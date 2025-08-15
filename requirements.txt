@@ -1,0 +1,8 @@
+opencv-python
+imutils
+imageio
+numpy
+scipy
+matplotlib
+scikit-image
+ipython
